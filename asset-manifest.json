@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Speedometer/static/css/main.49bae7cc.css",
+    "main.js": "/Speedometer/static/js/main.8e0d72d8.js",
+    "static/js/453.2e7ddb16.chunk.js": "/Speedometer/static/js/453.2e7ddb16.chunk.js",
+    "index.html": "/Speedometer/index.html",
+    "main.49bae7cc.css.map": "/Speedometer/static/css/main.49bae7cc.css.map",
+    "main.8e0d72d8.js.map": "/Speedometer/static/js/main.8e0d72d8.js.map",
+    "453.2e7ddb16.chunk.js.map": "/Speedometer/static/js/453.2e7ddb16.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.49bae7cc.css",
+    "static/js/main.8e0d72d8.js"
+  ]
+}
